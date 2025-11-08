@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An application to edit images with text prompts using Gemini 2.5 Flash Image and generate high-quality thumbnails with Imagen 4.0.",
+  "requestFramePermissions": []
+}
